@@ -1,0 +1,29 @@
+.elementor-kit-5{--e-global-color-primary:#F1F1F1;--e-global-color-secondary:#9959A2;--e-global-color-text:#76287F;--e-global-color-accent:#956AB2;--e-global-color-45561c7:#000000;--e-global-color-6eb2e8e:#93003F;--e-global-color-3fed121:#FFF8F1;--e-global-color-ffd6fce:#724B55;--e-global-color-aaff9a3:#88492F;--e-global-typography-primary-font-family:"Noah";--e-global-typography-primary-font-size:40px;--e-global-typography-primary-font-weight:600;--e-global-typography-secondary-font-family:"Noah";--e-global-typography-secondary-font-size:20px;--e-global-typography-secondary-font-weight:400;--e-global-typography-text-font-family:"Noah";--e-global-typography-text-font-size:15px;--e-global-typography-text-font-weight:400;--e-global-typography-accent-font-family:"Noah";--e-global-typography-accent-font-size:20px;--e-global-typography-accent-font-weight:bold;}.elementor-kit-5 e-page-transition{background-color:#FFBC7D;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:1140px;}.e-con{--container-max-width:1140px;}.elementor-widget:not(:last-child){margin-block-end:20px;}.elementor-element{--widgets-spacing:20px 20px;--widgets-spacing-row:20px;--widgets-spacing-column:20px;}{}h1.entry-title{display:var(--page-title-display);}.site-header .site-branding{flex-direction:column;align-items:stretch;}.site-header{padding-inline-end:0px;padding-inline-start:0px;}.site-footer .site-branding{flex-direction:column;align-items:stretch;}@media(max-width:1024px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:1024px;}.e-con{--container-max-width:1024px;}}@media(max-width:767px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:767px;}.e-con{--container-max-width:767px;}}/* Start Custom Fonts CSS */@font-face {
+	font-family: 'Noah';
+	font-style: italic;
+	font-weight: normal;
+	font-display: auto;
+	src: url('../fonts/noah-regularitalic.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Noah';
+	font-style: normal;
+	font-weight: bold;
+	font-display: auto;
+	src: url('../fonts/noah-bold.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Noah';
+	font-style: italic;
+	font-weight: bold;
+	font-display: auto;
+	src: url('../fonts/noah-bolditalic.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Noah';
+	font-style: normal;
+	font-weight: normal;
+	font-display: auto;
+	src: url('../fonts/noah-regular.ttf') format('truetype');
+}
+/* End Custom Fonts CSS */
